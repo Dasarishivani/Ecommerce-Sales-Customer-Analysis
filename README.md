@@ -24,6 +24,9 @@ This project demonstrates an interactive E-commerce Sales Dashboard built using 
 
 ## Dataset
 This version uses 5 sample practice records to demonstrate the dashboard functionality. The results are not representative of the complete Online Retail dataset.
+## Dashboard Preview
+
+![E-commerce Dashboard](dashboard.png)
 
 ## Project File
 `Ecommerce_Sales_Analysis.pbix`
